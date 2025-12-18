@@ -18,10 +18,7 @@ include'libs/load.php';
     />
     <meta name="generator" content="Astro v5.13.2" />
     <title>Album example · Bootstrap v5.3</title>
-    <link
-      rel="canonical"
-      href="https://getbootstrap.com/docs/5.3/examples/album/"
-    />
+   
     <script src="/practicephp/app/assets/js/color-modes.js"></script>
     <link href="/practicephp/app/assets/dist/css/bootstrap.min.css" rel="stylesheet" />
     <meta name="theme-color" content="#712cf9" />
