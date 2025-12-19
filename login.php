@@ -5,6 +5,8 @@ ini_set('display_errors', 1);
 
 include'libs/load.php';
 
+
+
 ?>
 <!doctype html>
 <html lang="en" data-bs-theme="auto">
@@ -21,7 +23,10 @@ include'libs/load.php';
    
     <script src="/practicephp/app/assets/js/color-modes.js"></script>
     <link href="/practicephp/app/assets/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
+</head> 
     <meta name="theme-color" content="#712cf9" />
+
     <style>
       .bd-placeholder-img {
         font-size: 1.125rem;
@@ -222,6 +227,7 @@ include'libs/load.php';
 
 </header>
     <main>
+
 
     <?php load_template('_login');?>
      
