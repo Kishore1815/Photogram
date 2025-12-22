@@ -11,7 +11,32 @@ include'libs/load.php';
 <!doctype html>
 <html lang="en" data-bs-theme="auto">
  
+<?php
 
+if ($_SERVER['REQUEST_METHOD'] === 'POST')
+  {
+$username=$_POST['Username'];
+$password=$_POST['Password'];
+$email=$_POST['email'];
+$phone=$_POST['Phone'];
+$result= signup($username ,$password ,$email ,$phone);
+
+
+if ($result ==true)
+  {
+   echo "<h3>Signup success </h3>";
+    echo "<p>You will be redirected to the login page shortly...</p>";
+
+    echo '<meta http-equiv="refresh" content="3;url=login.php">';
+exit ;
+}
+else {
+echo (" try again ");
+
+}
+}
+
+?>
 
 <?php load_template('head');?> 
   
@@ -27,7 +52,7 @@ include'libs/load.php';
 <main class="form-signin text-center" style="max-width: 330px; width: 100%;">
 
 
-  <form method="post"       action=" test.php">
+  <form method="post"       action="signup.php">
 
     <img
       class="mb-4"
@@ -70,7 +95,7 @@ include'libs/load.php';
         type="text"
         class="form-control"
         id="floatingInput"
-        name="Username "
+        name="Username"
         placeholder="Username"
       >
       <label for="floatingInput">Username</label>
@@ -83,10 +108,10 @@ include'libs/load.php';
         type="text"
         class="form-control"
         id="floatingInput"
-        name="Phone number"
-        placeholder="phone number"
+        name="Phone"
+        placeholder="phone"
       >
-      <label for="Phone number">Phone Number</label>
+      <label for="Phone">Phone</label>
     </div>
 
 
@@ -117,3 +142,4 @@ include'libs/load.php';
     ></script>
   </body>
 </html>
+
